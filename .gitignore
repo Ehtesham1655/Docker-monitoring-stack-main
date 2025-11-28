@@ -1,0 +1,7 @@
+# Ignore Docker volumes
+prometheus_data/
+grafana_data/
+
+# Ignore swap and temporary files
+*.swp
+
